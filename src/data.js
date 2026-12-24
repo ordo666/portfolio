@@ -6,7 +6,7 @@ export const profile = {
   location: 'Indonesia',
   // Foto profil: taruh file foto di folder "public", lalu tulis namanya di sini (diawali "/").
   // Kalau file belum ada, yang tampil adalah inisial nama.
-  photo: '/public/mull.jpeg',
+  photo: '/mull.jpeg',
   email: 'mullyadii.1707@gmail.com',
   about: [
     'Saya mahasiswa Informatika di Universitas Siber Asia yang fokus pada pengembangan web. Saya menyukai proses mengubah ide menjadi aplikasi yang berjalan utuh, mulai dari tampilan antarmuka hingga server dan database.',
