@@ -40,7 +40,7 @@ export const projects = [
   },
   {
     title: 'Task Manager App',
-    year: '2025',
+    year: '2026',
     desc: 'Aplikasi manajemen tugas dengan drag & drop, label, dan sinkronisasi real-time.',
     tags: ['React', 'Node.js', 'Socket.io'],
     link: 'https://warm-tapioca-ebfb5e.netlify.app',
@@ -54,7 +54,7 @@ export const projects = [
   },
   {
     title: 'Weather Dashboard',
-    year: '2024',
+    year: '2026',
     desc: 'Dashboard cuaca dengan grafik prakiraan 7 hari menggunakan API publik.',
     tags: ['JavaScript', 'Chart.js', 'API'],
     link: 'https://cuaca-dashboard.netlify.app',
