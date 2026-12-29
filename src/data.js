@@ -43,21 +43,21 @@ export const projects = [
     year: '2025',
     desc: 'Aplikasi manajemen tugas dengan drag & drop, label, dan sinkronisasi real-time.',
     tags: ['React', 'Node.js', 'Socket.io'],
-    link: '#',
+    link: 'https://warm-tapioca-ebfb5e.netlify.app',
   },
   {
     title: 'Landing Page UMKM',
     year: '2025',
     desc: 'Website promosi responsif untuk usaha kecil dengan fokus pada kecepatan dan SEO.',
     tags: ['React', 'Tailwind', 'Vite'],
-    link: '#',
+    link: 'https://fantastic-pastelito-5d07d9.netlify.app',
   },
   {
     title: 'Weather Dashboard',
     year: '2024',
     desc: 'Dashboard cuaca dengan grafik prakiraan 7 hari menggunakan API publik.',
     tags: ['JavaScript', 'Chart.js', 'API'],
-    link: '#',
+    link: 'https://cuaca-dashboard.netlify.app',
   },
 ]
 

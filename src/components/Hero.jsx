@@ -23,8 +23,9 @@ export default function Hero() {
           <a href="#projects" className="rounded-full bg-neutral-900 px-6 py-3 text-sm font-medium text-white transition hover:bg-neutral-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-300">
             Lihat Proyek →
           </a>
-          <a href="#contact" className="rounded-full border border-neutral-300 px-6 py-3 text-sm font-medium transition hover:border-neutral-900 dark:border-neutral-700 dark:hover:border-white">
-            Hubungi Saya
+          <a href="/cv-mulyadi.pdf" download="CV-Mulyadi.pdf" className="rounded-full border border-neutral-300 px-6 py-3 text-sm font-medium transition hover:border-neutral-900 dark:border-neutral-700 dark:hover:border-white">
+            Download Cv
+            <download size={20} />
           </a>
         </div>
       </div>
